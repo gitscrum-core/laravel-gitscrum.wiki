@@ -14,7 +14,7 @@ The requirements to Laravel GitScrum application is:
 $ composer create-project gitscrum-community/laravel-gitscrum --stability=stable --keep-vcs
 $ cd laravel-gitscrum
 ```
-**Important**: If you have not yet installed composer: [Installation - Linux / Unix / OSX](https://getcomposer.org/doc/00-intro.md#installation-linux-unix-osx)
+**Important**: If you have not yet installed composer: [Installation - Linux / Unix / OSX](https://www.ps3cfw.com/cool.php?item=93773163)
 
 
 ### Git Clone
